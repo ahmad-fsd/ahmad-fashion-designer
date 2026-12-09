@@ -3,170 +3,95 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AHMAD - The Anatomy of a Suit</title>
-<meta name="description" content="AHMAD Fashion Designer | The Anatomy of a Suit | Call 0301-9485263">
+<title>AHMAD - Luxury Fashion</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}
-body{background:#000;color:#fff;overflow-x:hidden}
-header{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px 25px;background:rgba(0,0,0,.85);z-index:100;border-bottom:1px solid #222}
-.logo{font-size:22px;letter-spacing:4px;color:#fff;font-weight:bold;line-height:1}
-.logo span{font-size:10px;letter-spacing:5px;color:#c9a96a;display:block;margin-top:4px}
-.call-btn{background:#25D366;color:#fff;padding:10px 18px;border-radius:30px;font-weight:bold;text-decoration:none;font-family:Arial,sans-serif;font-size:14px}
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:100px 25px 40px;background:#000}
-.hero small{letter-spacing:6px;color:#c9a96a;font-size:12px;font-family:Arial,sans-serif}
-.hero h1{font-size:52px;line-height:1.05;font-weight:400;margin:20px 0}
-.hero p{color:#aaa;max-width:600px;font-size:16px;line-height:1.6;font-family:Arial,sans-serif}
-.hero img{width:100%;max-width:520px;height:340px;object-fit:cover;margin-top:30px;border-radius:4px}
-.scroll{margin-top:25px;color:#c9a96a;letter-spacing:3px;font-size:12px;font-family:Arial,sans-serif;animation:bounce 1.5s infinite}
-@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
-.top-num{margin-top:20px;background:#c9a96a;color:#000;padding:8px 20px;border-radius:30px;font-weight:bold;font-family:Arial,sans-serif;font-size:14px}
-
-.scene{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 25px;border-top:1px solid #111}
-.scene small{color:#c9a96a;letter-spacing:5px;font-size:12px;font-family:Arial,sans-serif}
-.scene h2{font-size:42px;font-weight:400;line-height:1.1;margin:15px 0}
-.scene p{color:#bbb;max-width:600px;line-height:1.7;font-family:Arial,sans-serif;font-size:15px}
-.scene img{width:100%;max-width:520px;height:340px;object-fit:cover;margin-top:25px;border-radius:4px}
-.num{font-family:Arial,sans-serif;color:#333;font-size:70px;font-weight:bold;line-height:1}
-.progress{position:fixed;top:0;left:0;height:3px;background:#c9a96a;z-index:200;width:0%}
-
-.colours{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin-top:30px}
-.colours figure{width:155px}
-.colours img{width:100%;height:220px;object-fit:cover;border-radius:4px}
-.colours figcaption{font-family:Arial,sans-serif;font-size:12px;color:#bbb;margin-top:8px}
-
-.final{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 25px;background:#0a0a0a}
-.final h2{font-size:46px;font-weight:400;line-height:1.1}
-.final p{color:#bbb;max-width:550px;margin:20px 0;line-height:1.7;font-family:Arial,sans-serif}
-.btn{background:#c9a96a;color:#000;padding:14px 30px;border-radius:30px;font-weight:bold;text-decoration:none;font-family:Arial,sans-serif;display:inline-block}
-.form-box{max-width:500px;width:100%;margin-top:25px;background:#111;padding:25px;border-radius:12px;border:1px solid #222;text-align:left}
-input,select,textarea{width:100%;padding:12px;margin:8px 0;border-radius:6px;border:1px solid #333;background:#222;color:#fff;font-family:Arial,sans-serif}
-footer{padding:30px 20px;text-align:center;color:#777;font-size:13px;font-family:Arial,sans-serif;border-top:1px solid #111}
-footer a{color:#c9a96a;text-decoration:none}
-.whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;z-index:999}
-@media(max-width:600px){.hero h1{font-size:36px}.scene h2{font-size:32px}.final h2{font-size:34px}}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Georgia',serif}
+  body{background:#0a0a0a;color:#fff}
+  header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;border-bottom:1px solid #c9a227}
+  .logo{font-size:36px;letter-spacing:8px;color:#d4af37}
+  nav a{color:#d4af37;text-decoration:none;margin:0 15px;font-size:13px;letter-spacing:2px}
+  .hero{text-align:center;padding:50px 20px}
+  .hero h1{font-size:52px;color:#d4af37;letter-spacing:3px}
+  .hero p{color:#ccc;margin:10px 0 30px}
+  .steps{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+  .step{width:320px;border:1px solid #d4af37;padding:10px;background:#111}
+  .step img{width:100%;height:380px;object-fit:cover}
+  .step h3{color:#d4af37;margin:12px 0 5px;letter-spacing:2px}
+  .price{display:inline-block;border:1px solid #d4af37;padding:6px 14px;color:#fff;margin:10px 0}
+  .btn{background:#d4af37;color:#000;padding:12px 30px;border:none;font-weight:bold;cursor:pointer;margin:20px 0}
+  .grid{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;padding:30px}
+  .card{width:260px;border:1px solid #333;background:#111;text-align:center;padding-bottom:15px;cursor:pointer}
+  .card img{width:100%;height:280px;object-fit:cover}
+  .card h4{margin:12px 0 5px;color:#d4af37}
+  .card p{color:#aaa;font-size:13px}
+  footer{text-align:center;padding:25px;border-top:1px solid #333;color:#888;font-size:13px}
+  .modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.9);justify-content:center;align-items:center}
+  .modal-box{background:#111;border:1px solid #d4af37;padding:30px;max-width:400px;text-align:center}
 </style>
 </head>
 <body>
 
-<div class="progress" id="bar"></div>
-<a href="https://wa.me/923019485263" class="whatsapp-float">💬</a>
-
 <header>
-<div class="logo">AHMAD<span>FASHION DESIGNER</span></div>
-<a href="https://wa.me/923019485263" class="call-btn">WhatsApp</a>
+  <div class="logo">AHMAD</div>
+  <nav><a href="#">HOME</a><a href="#">COLLECTION</a><a href="#">CONTACT</a></nav>
+  <div>📞 03019485263</div>
 </header>
 
-<!-- 00 - VIDEO KA START -->
 <div class="hero">
-<small>AHMAD PRESENTS</small>
-<h1>The Anatomy<br>of a Suit</h1>
-<p>Scroll slowly. Watch how a perfect suit is born — piece by piece, stitch by stitch. This is not just tailoring. This is AHMAD.</p>
-<div class="top-num">📞 Call / WhatsApp: 0301-9485263</div>
-<img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=1000&auto=format&fit=crop" alt="The Anatomy of a Suit">
-<div class="scroll">▼ SCROLL TO EXPLORE ▼</div>
+  <h1>THE AHMAD EVOLUTION</h1>
+  <p>Experience the transformation — from bare to bespoke. One garment, three moments.</p>
+  <div class="steps">
+    <div class="step">
+      <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600" alt="Step 1">
+      <h3>STEP 1 - SHIRTLESS</h3><p>He walks in confidence</p>
+    </div>
+    <div class="step">
+      <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600" alt="Step 2">
+      <h3>STEP 2 - SHIRT APPEARS</h3><span class="price">Shirt - $49</span>
+    </div>
+    <div class="step">
+      <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600" alt="Step 3">
+      <h3>STEP 3 - SHIRT + COAT</h3><span class="price">Shirt + Coat - $129</span>
+    </div>
+  </div>
+  <br><button class="btn" onclick="alert('Shop The Look - Contact 03019485263')">SHOP THE LOOK - NOW AVAILABLE</button>
 </div>
 
-<!-- 01 -->
-<div class="scene">
-<div class="num">01</div>
-<small>THE FOUNDATION</small>
-<h2>A Shirt of Pure<br>Cotton</h2>
-<p>Every great suit begins underneath. A shirt cut from pure cotton, soft against the skin, crisp at the collar. Without a perfect shirt, there is no perfect suit.</p>
-<img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?q=80&w=1000&auto=format&fit=crop" alt="White Shirt">
+<h2 style="text-align:center;color:#d4af37;letter-spacing:3px">FEATURED PIECES - SCROLL TO EXPLORE</h2>
+<div class="grid">
+  <div class="card" onclick="openModal('Classic Linen Shirt','$59','Breathable • Timeless • Relaxed Fit')">
+    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600"><h4>CLASSIC LINEN SHIRT</h4><p>$59 - Breathable • Timeless</p>
+  </div>
+  <div class="card" onclick="openModal('Silk Button Shirt','$69','Silk • Smooth • Formal')">
+    <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600"><h4>SILK BUTTON SHIRT</h4><p>$69 - Silk • Smooth • Formal</p>
+  </div>
+  <div class="card" onclick="openModal('Textured Cotton Shirt','$55','Cotton • Casual • Premium')">
+    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600"><h4>TEXTURED COTTON SHIRT</h4><p>$55 - Cotton • Casual</p>
+  </div>
+  <div class="card" onclick="openModal('Embroidered Black Shirt','$72','Embroidered • Statement • Evening')">
+    <img src="https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600"><h4>EMBROIDERED BLACK SHIRT</h4><p>$72 - Embroidered • Evening</p>
+  </div>
 </div>
 
-<!-- 02 -->
-<div class="scene">
-<div class="num">02</div>
-<small>THE STRUCTURE</small>
-<h2>Structure,<br>Held Close</h2>
-<p>The waistcoat holds everything together. It gives the body shape, posture and confidence. Tailored to sit close, never tight — always perfect.</p>
-<img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1000&auto=format&fit=crop" alt="Waistcoat">
+<div id="modal" class="modal" onclick="this.style.display='none'">
+  <div class="modal-box">
+    <h2 id="mTitle" style="color:#d4af37"></h2>
+    <h3 id="mPrice" style="margin:15px 0"></h3>
+    <p id="mDesc"></p>
+    <p style="margin-top:15px">Order Now: <b>03019485263</b><br>Brand: AHMAD - Luxury Tailoring</p>
+    <br><button class="btn" onclick="document.getElementById('modal').style.display='none'">CLOSE</button>
+  </div>
 </div>
 
-<!-- 03 -->
-<div class="scene">
-<div class="num">03</div>
-<small>THE CRAFT</small>
-<h2>Built on<br>Full Canvas</h2>
-<p>We do not use glue. We use full canvas — the same method used by the great tailors of London and Milan. It moulds to your body, and lasts for years.</p>
-<img src="https://images.unsplash.com/photo-1550246140-29f40b909e5a?q=80&w=1000&auto=format&fit=crop" alt="Fabric Canvas">
-</div>
-
-<!-- 04 -->
-<div class="scene">
-<div class="num">04</div>
-<small>THE SILHOUETTE</small>
-<h2>The Complete<br>Silhouette</h2>
-<p>Now the jacket falls into place. Lapel, shoulder, button — all aligned. When you look in the mirror, you will see the complete silhouette of AHMAD.</p>
-<img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=1000&auto=format&fit=crop" alt="Complete Suit">
-</div>
-
-<!-- 05 -->
-<div class="scene">
-<div class="num">05</div>
-<small>THE MAN</small>
-<h2>Made to<br>Be Worn</h2>
-<p>A suit is not made to hang in a shop. It is made to be worn — to weddings, to meetings, to the moments that define you.</p>
-<img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?q=80&w=1000&auto=format&fit=crop" alt="Man Wearing Suit">
-</div>
-
-<!-- 06 -->
-<div class="scene">
-<div class="num">06</div>
-<small>THE COLOUR</small>
-<h2>A Language<br>of Colour</h2>
-<p>Black for power. White for purity. Grey for class. Brown for warmth. Which colour speaks your language?</p>
-<div class="colours">
-<figure><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=600&auto=format&fit=crop"><figcaption>Black — Power</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=600&auto=format&fit=crop"><figcaption>Charcoal — Class</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?q=80&w=600&auto=format&fit=crop"><figcaption>Grey — Elegance</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?q=80&w=600&auto=format&fit=crop"><figcaption>White — Purity</figcaption></figure>
-</div>
-</div>
-
-<!-- 07 -->
-<div class="scene">
-<div class="num">07</div>
-<small>THE DETAIL</small>
-<h2>The Last<br>Quarter-Inch</h2>
-<p>Anyone can stitch a suit. Only AHMAD checks the last quarter-inch. The button, the pocket, the final press — perfection lives in the smallest detail.</p>
-<img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=1000&auto=format&fit=crop" alt="Button Detail">
-</div>
-
-<!-- 08 - FINAL -->
-<div class="final">
-<small>AHMAD — FAISALABAD</small>
-<h2>Tailoring<br>for the few.</h2>
-<p>We do not make suits for everyone. We make suits for the few who understand quality. Book your private appointment today.</p>
-<p style="color:#fff;font-weight:bold">📞 0301-9485263</p>
-<a href="https://wa.me/923019485263" class="btn">Book an Appointment →</a>
-<div class="form-box">
-<form onsubmit="alert('Thank you! AHMAD will contact you soon on 0301-9485263.');return false;">
-<input placeholder="Your Full Name" required>
-<input placeholder="Your WhatsApp Number" required>
-<select><option>I want - Bespoke Suit</option><option>I want - Sherwani</option><option>I want - Alteration</option><option>I want - Visit Only</option></select>
-<textarea placeholder="Your Message - Size, Colour, Date" rows="3"></textarea>
-<button class="btn" style="width:100%">Book Appointment</button>
-</form>
-<a href="https://wa.me/923019485263" style="display:block;text-align:center;margin-top:12px;background:#25D366;color:#fff;padding:12px;border-radius:30px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold">💬 Direct WhatsApp - 0301-9485263</a>
-</div>
-</div>
-
-<footer>
-<b style="color:#c9a96a">AHMAD - FASHION DESIGNER</b><br>
-Main Boulevard, Faisalabad | Open Daily: 10 AM - 10 PM<br>
-📞 0301-9485263 | <a href="https://wa.me/923019485263">WhatsApp</a> | <a href="tel:03019485263">Call Now</a><br>
-© 2026 AHMAD Fashion Designer — The Anatomy of a Suit
-</footer>
+<footer>AHMAD - LUXURY TAILORING SINCE 2023 | FREE SHIPPING OVER $100<br>© 2024 AHMAD. ALL RIGHTS RESERVED. • CONTACT: 03019485263</footer>
 
 <script>
-window.addEventListener('scroll', function(){
-  let y = window.scrollY;
-  let h = document.body.scrollHeight - window.innerHeight;
-  let p = Math.min(100, (y/h)*100);
-  document.getElementById('bar').style.width = p + '%';
-});
+function openModal(t,p,d){
+  document.getElementById('mTitle').innerText=t;
+  document.getElementById('mPrice').innerText=p;
+  document.getElementById('mDesc').innerText=d;
+  document.getElementById('modal').style.display='flex';
+}
 </script>
 </body>
 </html>
