@@ -3,59 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AHMAD - Fashion Designer</title>
-<meta name="description" content="AHMAD Fashion Designer | Call 0301-9485263">
+<title>AHMAD - The Anatomy of a Suit</title>
+<meta name="description" content="AHMAD Fashion Designer | The Anatomy of a Suit | Call 0301-9485263">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#0a0a0a;color:#fff;overflow-x:hidden}
-header{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;background:#111;position:sticky;top:0;z-index:100}
-.logo{font-size:24px;letter-spacing:3px;color:#d4af37;font-weight:bold;line-height:1}
-.logo span{font-size:10px;display:block;letter-spacing:4px;color:#fff}
-.btn{background:#d4af37;color:#000;padding:11px 22px;border:none;border-radius:5px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
-.call-btn{background:#25D366;color:#fff;padding:11px 18px;border-radius:5px;font-weight:bold;text-decoration:none;display:inline-block}
-.hero{min-height:95vh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:40px 20px;background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.9)),url('https://picsum.photos/seed/ahmad-suit/1200/800');background-size:cover;background-position:center}
-.hero h1{font-size:42px;line-height:1.1}
-.hero h1 span{color:#d4af37}
-.hero p{margin:15px 0;color:#eee;max-width:600px;font-size:16px}
-.top-number{background:#d4af37;color:#000;padding:8px 18px;border-radius:30px;font-weight:bold;margin-bottom:15px}
-.scroll-hint{margin-top:15px;color:#d4af37;animation:bounce 1.2s infinite;font-weight:bold}
-@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(12px)}}
-.anatomy{padding:70px 20px;text-align:center}
-.anatomy h2{font-size:32px;color:#d4af37}
-.anatomy p{color:#aaa;margin:10px 0 20px}
-.main-pic{width:100%;max-width:420px;height:280px;object-fit:cover;border-radius:15px;border:2px solid #d4af37;margin:10px auto;display:block}
-.suit{position:relative;width:310px;height:480px;margin:20px auto}
-.piece{position:absolute;left:0;width:100%;padding:16px;background:#1a1a1a;border:2px solid #d4af37;border-radius:12px;text-align:center;opacity:0;transition:all .9s ease}
-.piece.show{opacity:1;transform:translateX(0) rotate(0deg) scale(1)!important}
-.piece b{color:#d4af37;display:block;font-size:15px}
-.piece span{font-size:12px;color:#ccc}
-.p1{bottom:0;background:#d4af37;transform:translateX(-120px) rotate(-10deg) scale(.7)}
-.p1 b{color:#000}.p1 span{color:#222}
-.p2{bottom:80px;transform:translateX(120px) rotate(10deg) scale(.7)}
-.p3{bottom:160px;transform:translateX(-120px) rotate(-12deg) scale(.7)}
-.p4{bottom:240px;transform:translateX(120px) rotate(12deg) scale(.7)}
-.p5{bottom:320px;transform:translateY(-80px) scale(.7)}
-.progress{width:300px;height:8px;background:#333;margin:20px auto;border-radius:10px;overflow:hidden}
-.progress-bar{height:100%;width:0%;background:#d4af37;transition:width .3s}
-.section{padding:50px 20px;text-align:center}
-.section h2{font-size:32px;color:#d4af37;margin-bottom:8px}
-.section p{color:#bbb;max-width:700px;margin:0 auto 25px}
-.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
-.card{background:#1a1a1a;border:1px solid #333;width:320px;border-radius:15px;overflow:hidden}
-.card img{width:100%;height:220px;object-fit:cover;display:block}
-.card div{padding:20px}
-.card h3{color:#d4af37;margin-bottom:8px}
-.gallery{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.gallery img{width:160px;height:160px;object-fit:cover;border-radius:12px;border:2px solid #d4af37}
-.form-box{background:#1a1a1a;max-width:600px;margin:0 auto;padding:25px;border-radius:12px;border:1px solid #d4af37}
-input,select,textarea{width:100%;padding:12px;margin:8px 0;border-radius:6px;border:1px solid #444;background:#222;color:#fff}
-footer{background:#111;padding:30px 20px;text-align:center;color:#888;font-size:14px}
-footer a{color:#d4af37;text-decoration:none}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}
+body{background:#000;color:#fff;overflow-x:hidden}
+header{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px 25px;background:rgba(0,0,0,.85);z-index:100;border-bottom:1px solid #222}
+.logo{font-size:22px;letter-spacing:4px;color:#fff;font-weight:bold;line-height:1}
+.logo span{font-size:10px;letter-spacing:5px;color:#c9a96a;display:block;margin-top:4px}
+.call-btn{background:#25D366;color:#fff;padding:10px 18px;border-radius:30px;font-weight:bold;text-decoration:none;font-family:Arial,sans-serif;font-size:14px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:100px 25px 40px;background:#000}
+.hero small{letter-spacing:6px;color:#c9a96a;font-size:12px;font-family:Arial,sans-serif}
+.hero h1{font-size:52px;line-height:1.05;font-weight:400;margin:20px 0}
+.hero p{color:#aaa;max-width:600px;font-size:16px;line-height:1.6;font-family:Arial,sans-serif}
+.hero img{width:100%;max-width:520px;height:340px;object-fit:cover;margin-top:30px;border-radius:4px}
+.scroll{margin-top:25px;color:#c9a96a;letter-spacing:3px;font-size:12px;font-family:Arial,sans-serif;animation:bounce 1.5s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+.top-num{margin-top:20px;background:#c9a96a;color:#000;padding:8px 20px;border-radius:30px;font-weight:bold;font-family:Arial,sans-serif;font-size:14px}
+
+.scene{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 25px;border-top:1px solid #111}
+.scene small{color:#c9a96a;letter-spacing:5px;font-size:12px;font-family:Arial,sans-serif}
+.scene h2{font-size:42px;font-weight:400;line-height:1.1;margin:15px 0}
+.scene p{color:#bbb;max-width:600px;line-height:1.7;font-family:Arial,sans-serif;font-size:15px}
+.scene img{width:100%;max-width:520px;height:340px;object-fit:cover;margin-top:25px;border-radius:4px}
+.num{font-family:Arial,sans-serif;color:#333;font-size:70px;font-weight:bold;line-height:1}
+.progress{position:fixed;top:0;left:0;height:3px;background:#c9a96a;z-index:200;width:0%}
+
+.colours{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.colours figure{width:155px}
+.colours img{width:100%;height:220px;object-fit:cover;border-radius:4px}
+.colours figcaption{font-family:Arial,sans-serif;font-size:12px;color:#bbb;margin-top:8px}
+
+.final{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 25px;background:#0a0a0a}
+.final h2{font-size:46px;font-weight:400;line-height:1.1}
+.final p{color:#bbb;max-width:550px;margin:20px 0;line-height:1.7;font-family:Arial,sans-serif}
+.btn{background:#c9a96a;color:#000;padding:14px 30px;border-radius:30px;font-weight:bold;text-decoration:none;font-family:Arial,sans-serif;display:inline-block}
+.form-box{max-width:500px;width:100%;margin-top:25px;background:#111;padding:25px;border-radius:12px;border:1px solid #222;text-align:left}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border-radius:6px;border:1px solid #333;background:#222;color:#fff;font-family:Arial,sans-serif}
+footer{padding:30px 20px;text-align:center;color:#777;font-size:13px;font-family:Arial,sans-serif;border-top:1px solid #111}
+footer a{color:#c9a96a;text-decoration:none}
 .whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;z-index:999}
+@media(max-width:600px){.hero h1{font-size:36px}.scene h2{font-size:32px}.final h2{font-size:34px}}
 </style>
 </head>
 <body>
 
+<div class="progress" id="bar"></div>
 <a href="https://wa.me/923019485263" class="whatsapp-float">💬</a>
 
 <header>
@@ -63,57 +56,91 @@ footer a{color:#d4af37;text-decoration:none}
 <a href="https://wa.me/923019485263" class="call-btn">WhatsApp</a>
 </header>
 
+<!-- 00 - VIDEO KA START -->
 <div class="hero">
-<div class="top-number">📞 Call / WhatsApp: 0301-9485263</div>
-<h1>The Anatomy of<br><span>A Perfect Suit</span></h1>
-<p>AHMAD — Fashion Designer. Premium Bespoke Suits, Sherwani & Luxury Tailoring in Faisalabad.</p>
-<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
-<a href="#anatomy" class="btn">Start Building ↓</a>
-<a href="https://wa.me/923019485263" class="call-btn">💬 WhatsApp Now</a>
-</div>
-<div class="scroll-hint">▼ SCROLL TO EXPLORE - SUIT BANEGA ▼</div>
+<small>AHMAD PRESENTS</small>
+<h1>The Anatomy<br>of a Suit</h1>
+<p>Scroll slowly. Watch how a perfect suit is born — piece by piece, stitch by stitch. This is not just tailoring. This is AHMAD.</p>
+<div class="top-num">📞 Call / WhatsApp: 0301-9485263</div>
+<img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=1000&auto=format&fit=crop" alt="The Anatomy of a Suit">
+<div class="scroll">▼ SCROLL TO EXPLORE ▼</div>
 </div>
 
-<div class="anatomy" id="anatomy">
-<h2>Discover The Craft — Video Jaisa</h2>
-<p>Neeche Scroll Karo — Tukre Ur Kar Aayenge Aur Jur Jayenge</p>
-<img class="main-pic" src="https://picsum.photos/seed/ahmad-main/900/600" alt="AHMAD Suit">
-<div class="suit">
-<div class="piece p5" id="piece5"><b>05 — FINAL TOUCH ✨</b><span>Pocket Square • Hand Stitching</span></div>
-<div class="piece p4" id="piece4"><b>04 — HORN BUTTONS</b><span>Premium Buttons • Finishing</span></div>
-<div class="piece p3" id="piece3"><b>03 — STRUCTURED LAPEL</b><span>Sharp Lapel • Perfect Shape</span></div>
-<div class="piece p2" id="piece2"><b>02 — SILK LINING</b><span>Soft Silk • Comfort Inside</span></div>
-<div class="piece p1" id="piece1"><b>01 — WOOL FABRIC 🧵</b><span>Premium Wool • AHMAD Collection</span></div>
-</div>
-<div class="progress"><div class="progress-bar" id="bar"></div></div>
-<p id="status" style="color:#d4af37;font-weight:bold">Keep Scrolling... 0% Built</p>
-<button class="btn" onclick="replay()">🔁 Animation Dobara Dekho</button>
+<!-- 01 -->
+<div class="scene">
+<div class="num">01</div>
+<small>THE FOUNDATION</small>
+<h2>A Shirt of Pure<br>Cotton</h2>
+<p>Every great suit begins underneath. A shirt cut from pure cotton, soft against the skin, crisp at the collar. Without a perfect shirt, there is no perfect suit.</p>
+<img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?q=80&w=1000&auto=format&fit=crop" alt="White Shirt">
 </div>
 
-<div class="section">
-<h2>Our Collection</h2>
-<p>Ab pics pakka aayengi — Picsum wali pics hain.</p>
-<div class="gallery">
-<img src="https://picsum.photos/seed/suit1/400/400" alt="Suit">
-<img src="https://picsum.photos/seed/suit2/400/400" alt="Suit 2">
-<img src="https://picsum.photos/seed/sherwani/400/400" alt="Sherwani">
-<img src="https://picsum.photos/seed/fabric/400/400" alt="Fabric">
+<!-- 02 -->
+<div class="scene">
+<div class="num">02</div>
+<small>THE STRUCTURE</small>
+<h2>Structure,<br>Held Close</h2>
+<p>The waistcoat holds everything together. It gives the body shape, posture and confidence. Tailored to sit close, never tight — always perfect.</p>
+<img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1000&auto=format&fit=crop" alt="Waistcoat">
+</div>
+
+<!-- 03 -->
+<div class="scene">
+<div class="num">03</div>
+<small>THE CRAFT</small>
+<h2>Built on<br>Full Canvas</h2>
+<p>We do not use glue. We use full canvas — the same method used by the great tailors of London and Milan. It moulds to your body, and lasts for years.</p>
+<img src="https://images.unsplash.com/photo-1550246140-29f40b909e5a?q=80&w=1000&auto=format&fit=crop" alt="Fabric Canvas">
+</div>
+
+<!-- 04 -->
+<div class="scene">
+<div class="num">04</div>
+<small>THE SILHOUETTE</small>
+<h2>The Complete<br>Silhouette</h2>
+<p>Now the jacket falls into place. Lapel, shoulder, button — all aligned. When you look in the mirror, you will see the complete silhouette of AHMAD.</p>
+<img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=1000&auto=format&fit=crop" alt="Complete Suit">
+</div>
+
+<!-- 05 -->
+<div class="scene">
+<div class="num">05</div>
+<small>THE MAN</small>
+<h2>Made to<br>Be Worn</h2>
+<p>A suit is not made to hang in a shop. It is made to be worn — to weddings, to meetings, to the moments that define you.</p>
+<img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?q=80&w=1000&auto=format&fit=crop" alt="Man Wearing Suit">
+</div>
+
+<!-- 06 -->
+<div class="scene">
+<div class="num">06</div>
+<small>THE COLOUR</small>
+<h2>A Language<br>of Colour</h2>
+<p>Black for power. White for purity. Grey for class. Brown for warmth. Which colour speaks your language?</p>
+<div class="colours">
+<figure><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=600&auto=format&fit=crop"><figcaption>Black — Power</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=600&auto=format&fit=crop"><figcaption>Charcoal — Class</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?q=80&w=600&auto=format&fit=crop"><figcaption>Grey — Elegance</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?q=80&w=600&auto=format&fit=crop"><figcaption>White — Purity</figcaption></figure>
 </div>
 </div>
 
-<div class="section" id="services">
-<h2>Shop / Services</h2>
-<p>Curated luxury tailoring & fashion.</p>
-<div class="cards">
-<div class="card"><img src="https://picsum.photos/seed/bespoke/800/500"><div><h3>👔 Bespoke Suit</h3><p>Custom made suit, starting at $100.</p><br><a href="https://wa.me/923019485263" class="call-btn">Order on WhatsApp</a></div></div>
-<div class="card"><img src="https://picsum.photos/seed/sherwani2/800/500"><div><h3>🤵 Sherwani</h3><p>Premium sherwani, starting at $150.</p><br><a href="https://wa.me/923019485263" class="call-btn">Order on WhatsApp</a></div></div>
-<div class="card"><img src="https://picsum.photos/seed/alter/800/500"><div><h3>✂️ Alteration</h3><p>Perfect fitting & repair.</p><br><a href="https://wa.me/923019485263" class="call-btn">Book on WhatsApp</a></div></div>
-</div>
+<!-- 07 -->
+<div class="scene">
+<div class="num">07</div>
+<small>THE DETAIL</small>
+<h2>The Last<br>Quarter-Inch</h2>
+<p>Anyone can stitch a suit. Only AHMAD checks the last quarter-inch. The button, the pocket, the final press — perfection lives in the smallest detail.</p>
+<img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=1000&auto=format&fit=crop" alt="Button Detail">
 </div>
 
-<div class="section" id="visit">
-<h2>Book Your Fitting</h2>
-<p>Call / WhatsApp: <b style="color:#d4af37">0301-9485263</b></p>
+<!-- 08 - FINAL -->
+<div class="final">
+<small>AHMAD — FAISALABAD</small>
+<h2>Tailoring<br>for the few.</h2>
+<p>We do not make suits for everyone. We make suits for the few who understand quality. Book your private appointment today.</p>
+<p style="color:#fff;font-weight:bold">📞 0301-9485263</p>
+<a href="https://wa.me/923019485263" class="btn">Book an Appointment →</a>
 <div class="form-box">
 <form onsubmit="alert('Thank you! AHMAD will contact you soon on 0301-9485263.');return false;">
 <input placeholder="Your Full Name" required>
@@ -122,46 +149,24 @@ footer a{color:#d4af37;text-decoration:none}
 <textarea placeholder="Your Message - Size, Colour, Date" rows="3"></textarea>
 <button class="btn" style="width:100%">Book Appointment</button>
 </form>
-<a href="https://wa.me/923019485263" class="call-btn" style="width:100%;margin-top:10px;text-align:center">💬 Direct WhatsApp - 0301-9485263</a>
+<a href="https://wa.me/923019485263" style="display:block;text-align:center;margin-top:12px;background:#25D366;color:#fff;padding:12px;border-radius:30px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold">💬 Direct WhatsApp - 0301-9485263</a>
 </div>
 </div>
 
 <footer>
-<b style="color:#d4af37">AHMAD - FASHION DESIGNER</b><br>
+<b style="color:#c9a96a">AHMAD - FASHION DESIGNER</b><br>
 Main Boulevard, Faisalabad | Open Daily: 10 AM - 10 PM<br>
-<b style="color:#fff;font-size:16px">📞 0301-9485263</b><br>
-<p style="margin-top:12px"><a href="https://wa.me/923019485263">💬 WhatsApp</a> | <a href="tel:03019485263">📞 Call Now</a></p>
-© 2026 AHMAD Fashion Designer
+📞 0301-9485263 | <a href="https://wa.me/923019485263">WhatsApp</a> | <a href="tel:03019485263">Call Now</a><br>
+© 2026 AHMAD Fashion Designer — The Anatomy of a Suit
 </footer>
 
 <script>
-function check(){
+window.addEventListener('scroll', function(){
   let y = window.scrollY;
   let h = document.body.scrollHeight - window.innerHeight;
-  let p = Math.min(100, (y / h) * 100);
+  let p = Math.min(100, (y/h)*100);
   document.getElementById('bar').style.width = p + '%';
-  if(y > 150) document.getElementById('piece1').classList.add('show');
-  if(y > 300) document.getElementById('piece2').classList.add('show');
-  if(y > 450) document.getElementById('piece3').classList.add('show');
-  if(y > 600) document.getElementById('piece4').classList.add('show');
-  if(y > 750) document.getElementById('piece5').classList.add('show');
-  let built = 0;
-  if(y>150) built=20; if(y>300) built=40; if(y>450) built=60; if(y>600) built=80; if(y>750) built=100;
-  document.getElementById('status').innerText = built==100 ? '✅ Your Suit Is Ready - By AHMAD!' : 'Keep Scrolling... '+built+'% Built';
-}
-function replay(){
-  document.querySelectorAll('.piece').forEach(p=>p.classList.remove('show'));
-  window.scrollTo({top: document.getElementById('anatomy').offsetTop - 50, behavior:'smooth'});
-  setTimeout(()=>{ document.getElementById('piece1').classList.add('show');
-    setTimeout(()=>document.getElementById('piece2').classList.add('show'),400);
-    setTimeout(()=>document.getElementById('piece3').classList.add('show'),800);
-    setTimeout(()=>document.getElementById('piece4').classList.add('show'),1200);
-    setTimeout(()=>document.getElementById('piece5').classList.add('show'),1600);
-  },800);
-}
-window.addEventListener('scroll', check);
-setTimeout(()=>{ document.getElementById('piece1').classList.add('show'); }, 1000);
-check();
+});
 </script>
 </body>
 </html>
