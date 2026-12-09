@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AHMAD - Fashion Designer</title>
-<meta name="description" content="AHMAD Fashion Designer | Bespoke Suits | Call 0301-9485263">
+<meta name="description" content="AHMAD Fashion Designer | Call 0301-9485263">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#0a0a0a;color:#fff;overflow-x:hidden}
@@ -13,8 +13,7 @@ header{display:flex;justify-content:space-between;align-items:center;padding:15p
 .logo span{font-size:10px;display:block;letter-spacing:4px;color:#fff}
 .btn{background:#d4af37;color:#000;padding:11px 22px;border:none;border-radius:5px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
 .call-btn{background:#25D366;color:#fff;padding:11px 18px;border-radius:5px;font-weight:bold;text-decoration:none;display:inline-block}
-.hero{min-height:95vh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:40px 20px;background:linear-gradient(rgba(0,0,0,.2),rgba(0,0,0,.9)),url('https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1200');background-size:cover;background-position:center;animation:zoomBg 6s ease-in-out infinite alternate}
-@keyframes zoomBg{from{background-size:100%}to{background-size:115%}}
+.hero{min-height:95vh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:40px 20px;background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.9)),url('https://picsum.photos/seed/ahmad-suit/1200/800');background-size:cover;background-position:center}
 .hero h1{font-size:42px;line-height:1.1}
 .hero h1 span{color:#d4af37}
 .hero p{margin:15px 0;color:#eee;max-width:600px;font-size:16px}
@@ -24,8 +23,7 @@ header{display:flex;justify-content:space-between;align-items:center;padding:15p
 .anatomy{padding:70px 20px;text-align:center}
 .anatomy h2{font-size:32px;color:#d4af37}
 .anatomy p{color:#aaa;margin:10px 0 20px}
-.main-pic{width:100%;max-width:420px;height:280px;object-fit:cover;border-radius:15px;border:2px solid #d4af37;margin:10px auto;display:block;animation:floatPic 3s ease-in-out infinite}
-@keyframes floatPic{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.main-pic{width:100%;max-width:420px;height:280px;object-fit:cover;border-radius:15px;border:2px solid #d4af37;margin:10px auto;display:block}
 .suit{position:relative;width:310px;height:480px;margin:20px auto}
 .piece{position:absolute;left:0;width:100%;padding:16px;background:#1a1a1a;border:2px solid #d4af37;border-radius:12px;text-align:center;opacity:0;transition:all .9s ease}
 .piece.show{opacity:1;transform:translateX(0) rotate(0deg) scale(1)!important}
@@ -43,13 +41,12 @@ header{display:flex;justify-content:space-between;align-items:center;padding:15p
 .section h2{font-size:32px;color:#d4af37;margin-bottom:8px}
 .section p{color:#bbb;max-width:700px;margin:0 auto 25px}
 .cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
-.card{background:#1a1a1a;border:1px solid #333;width:320px;border-radius:15px;overflow:hidden;opacity:0;transform:translateY(60px);transition:.8s}
-.card.show{transform:translateY(0);opacity:1}
-.card img{width:100%;height:200px;object-fit:cover;display:block}
+.card{background:#1a1a1a;border:1px solid #333;width:320px;border-radius:15px;overflow:hidden}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
 .card div{padding:20px}
 .card h3{color:#d4af37;margin-bottom:8px}
 .gallery{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.gallery img{width:160px;height:160px;object-fit:cover;border-radius:12px;border:1px solid #333}
+.gallery img{width:160px;height:160px;object-fit:cover;border-radius:12px;border:2px solid #d4af37}
 .form-box{background:#1a1a1a;max-width:600px;margin:0 auto;padding:25px;border-radius:12px;border:1px solid #d4af37}
 input,select,textarea{width:100%;padding:12px;margin:8px 0;border-radius:6px;border:1px solid #444;background:#222;color:#fff}
 footer{background:#111;padding:30px 20px;text-align:center;color:#888;font-size:14px}
@@ -80,7 +77,7 @@ footer a{color:#d4af37;text-decoration:none}
 <div class="anatomy" id="anatomy">
 <h2>Discover The Craft — Video Jaisa</h2>
 <p>Neeche Scroll Karo — Tukre Ur Kar Aayenge Aur Jur Jayenge</p>
-<img class="main-pic" src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=900" alt="AHMAD Suit">
+<img class="main-pic" src="https://picsum.photos/seed/ahmad-main/900/600" alt="AHMAD Suit">
 <div class="suit">
 <div class="piece p5" id="piece5"><b>05 — FINAL TOUCH ✨</b><span>Pocket Square • Hand Stitching</span></div>
 <div class="piece p4" id="piece4"><b>04 — HORN BUTTONS</b><span>Premium Buttons • Finishing</span></div>
@@ -95,12 +92,12 @@ footer a{color:#d4af37;text-decoration:none}
 
 <div class="section">
 <h2>Our Collection</h2>
-<p>Real pics — Client ko sab kuch dikhega.</p>
+<p>Ab pics pakka aayengi — Picsum wali pics hain.</p>
 <div class="gallery">
-<img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600" alt="Suit">
-<img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600" alt="Suit 2">
-<img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600" alt="Sherwani">
-<img src="https://images.unsplash.com/photo-1550246140-29f40b909e5a?w=600" alt="Fabric">
+<img src="https://picsum.photos/seed/suit1/400/400" alt="Suit">
+<img src="https://picsum.photos/seed/suit2/400/400" alt="Suit 2">
+<img src="https://picsum.photos/seed/sherwani/400/400" alt="Sherwani">
+<img src="https://picsum.photos/seed/fabric/400/400" alt="Fabric">
 </div>
 </div>
 
@@ -108,9 +105,9 @@ footer a{color:#d4af37;text-decoration:none}
 <h2>Shop / Services</h2>
 <p>Curated luxury tailoring & fashion.</p>
 <div class="cards">
-<div class="card"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800"><div><h3>👔 Bespoke Suit</h3><p>Custom made suit, starting at $100.</p><br><a href="https://wa.me/923019485263" class="call-btn">Order on WhatsApp</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=800"><div><h3>🤵 Sherwani</h3><p>Premium sherwani, starting at $150.</p><br><a href="https://wa.me/923019485263" class="call-btn">Order on WhatsApp</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1550246140-29f40b909e5a?w=800"><div><h3>✂️ Alteration</h3><p>Perfect fitting & repair.</p><br><a href="https://wa.me/923019485263" class="call-btn">Book on WhatsApp</a></div></div>
+<div class="card"><img src="https://picsum.photos/seed/bespoke/800/500"><div><h3>👔 Bespoke Suit</h3><p>Custom made suit, starting at $100.</p><br><a href="https://wa.me/923019485263" class="call-btn">Order on WhatsApp</a></div></div>
+<div class="card"><img src="https://picsum.photos/seed/sherwani2/800/500"><div><h3>🤵 Sherwani</h3><p>Premium sherwani, starting at $150.</p><br><a href="https://wa.me/923019485263" class="call-btn">Order on WhatsApp</a></div></div>
+<div class="card"><img src="https://picsum.photos/seed/alter/800/500"><div><h3>✂️ Alteration</h3><p>Perfect fitting & repair.</p><br><a href="https://wa.me/923019485263" class="call-btn">Book on WhatsApp</a></div></div>
 </div>
 </div>
 
@@ -151,10 +148,6 @@ function check(){
   let built = 0;
   if(y>150) built=20; if(y>300) built=40; if(y>450) built=60; if(y>600) built=80; if(y>750) built=100;
   document.getElementById('status').innerText = built==100 ? '✅ Your Suit Is Ready - By AHMAD!' : 'Keep Scrolling... '+built+'% Built';
-  document.querySelectorAll('.card').forEach(c=>{
-    let top = c.getBoundingClientRect().top;
-    if(top < window.innerHeight-30) c.classList.add('show');
-  });
 }
 function replay(){
   document.querySelectorAll('.piece').forEach(p=>p.classList.remove('show'));
