@@ -1,140 +1,184 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AHMAD - Where Luxury Meets Experience</title>
+<title>AHMAD - Fashion Designer</title>
+<meta name="description" content="AHMAD Fashion Designer | Bespoke Suits | Call 0301-9485263">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#0a0a0a;color:#fff;overflow-x:hidden}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:#111;position:sticky;top:0;z-index:100}
-.logo{font-size:32px;letter-spacing:5px;color:#d4af37;font-weight:bold}
-nav a{color:#fff;text-decoration:none;margin:0 12px;font-size:14px}
-.btn{background:#d4af37;color:#000;padding:11px 24px;border:none;border-radius:5px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 20px;background:radial-gradient(circle at center,#222 0%,#0a0a0a 70%)}
-.hero h1{font-size:52px;line-height:1.1}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;background:#111;position:sticky;top:0;z-index:100}
+.logo{font-size:24px;letter-spacing:3px;color:#d4af37;font-weight:bold;line-height:1}
+.logo span{font-size:10px;display:block;letter-spacing:4px;color:#fff}
+.btn{background:#d4af37;color:#000;padding:11px 22px;border:none;border-radius:5px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
+.call-btn{background:#25D366;color:#fff;padding:11px 18px;border-radius:5px;font-weight:bold;text-decoration:none;display:inline-block}
+.hero{min-height:95vh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:40px 20px;background:linear-gradient(rgba(0,0,0,.2),rgba(0,0,0,.9)),url('https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1200');background-size:cover;background-position:center;animation:zoomBg 6s ease-in-out infinite alternate}
+@keyframes zoomBg{from{background-size:100%}to{background-size:115%}}
+.hero h1{font-size:42px;line-height:1.1;animation:slideDown 1s ease}
+@keyframes slideDown{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:translateY(0)}}
 .hero h1 span{color:#d4af37}
-.hero p{margin:20px 0;color:#bbb;max-width:600px;font-size:17px}
-.scroll-hint{margin-top:20px;color:#d4af37;animation:bounce 1.5s infinite}
-@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+.hero p{margin:15px 0;color:#eee;max-width:600px;font-size:16px;animation:fadeIn 1.5s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.top-number{background:#d4af37;color:#000;padding:8px 18px;border-radius:30px;font-weight:bold;margin-bottom:15px;animation:pop 1s ease}
+@keyframes pop{0%{transform:scale(0)}80%{transform:scale(1.1)}100%{transform:scale(1)}}
+.scroll-hint{margin-top:15px;color:#d4af37;animation:bounce 1.2s infinite;font-weight:bold}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(12px)}}
 
-/* ANIMATION SECTION - Jaisa Video Me Tha */
-.anatomy{padding:80px 20px;text-align:center;background:#0a0a0a}
-.anatomy h2{font-size:38px;color:#d4af37}
-.anatomy p{color:#aaa;margin:10px 0 40px}
-.building{position:relative;width:280px;height:480px;margin:0 auto}
-.floor{position:absolute;left:0;width:100%;padding:18px;background:#1a1a1a;border:2px solid #d4af37;border-radius:10px;text-align:center;opacity:0;transform:translateY(80px) scale(.8);transition:all .8s ease}
-.floor.show{opacity:1;transform:translateY(0) scale(1)}
-.floor b{color:#d4af37;display:block;font-size:16px}
-.floor span{font-size:13px;color:#ccc}
-.f5{bottom:340px}.f4{bottom:260px}.f3{bottom:180px}.f2{bottom:100px}.f1{bottom:20px;background:#d4af37;color:#000}.f1 b{color:#000}.f1 span{color:#222}
-.progress{width:280px;height:6px;background:#333;margin:30px auto;border-radius:10px;overflow:hidden}
+.anatomy{padding:70px 20px;text-align:center}
+.anatomy h2{font-size:32px;color:#d4af37}
+.anatomy p{color:#aaa;margin:10px 0 20px}
+.main-pic{width:100%;max-width:420px;height:280px;object-fit:cover;border-radius:15px;border:2px solid #d4af37;margin:10px auto;display:block;animation:floatPic 3s ease-in-out infinite}
+@keyframes floatPic{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* VIDEO JAISA SUIT ANIMATION - AB BAHUT TEZ */
+.suit{position:relative;width:310px;height:480px;margin:20px auto;perspective:1000px}
+.piece{position:absolute;left:0;width:100%;padding:16px;background:#1a1a1a;border:2px solid #d4af37;border-radius:12px;text-align:center;opacity:0;transition:all .9s cubic-bezier(.2,.9,.3,1.2);box-shadow:0 10px 30px rgba(212,175,55,.3)}
+.piece.show{opacity:1;transform:translateX(0) rotate(0deg) scale(1)!important}
+.piece b{color:#d4af37;display:block;font-size:15px}
+.piece span{font-size:12px;color:#ccc}
+.p1{bottom:0;background:#d4af37;transform:translateX(-120px) rotate(-10deg) scale(.7)}
+.p1 b{color:#000}.p1 span{color:#222}
+.p2{bottom:80px;transform:translateX(120px) rotate(10deg) scale(.7)}
+.p3{bottom:160px;transform:translateX(-120px) rotate(-12deg) scale(.7)}
+.p4{bottom:240px;transform:translateX(120px) rotate(12deg) scale(.7)}
+.p5{bottom:320px;transform:translateY(-80px) scale(.7)}
+.progress{width:300px;height:8px;background:#333;margin:20px auto;border-radius:10px;overflow:hidden}
 .progress-bar{height:100%;width:0%;background:#d4af37;transition:width .3s}
-
-.section{padding:60px 30px;text-align:center}
-.section h2{font-size:34px;color:#d4af37;margin-bottom:10px}
-.section p{color:#bbb;max-width:700px;margin:0 auto 30px}
+.section{padding:50px 20px;text-align:center}
+.section h2{font-size:32px;color:#d4af37;margin-bottom:8px}
+.section p{color:#bbb;max-width:700px;margin:0 auto 25px}
 .cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
-.card{background:#1a1a1a;border:1px solid #333;padding:28px;width:300px;border-radius:12px;transform:translateY(40px);opacity:0;transition:.7s}
-.card.show{transform:translateY(0);opacity:1}
-.card h3{color:#d4af37;margin:10px 0}
-.form-box{background:#1a1a1a;max-width:600px;margin:0 auto;padding:30px;border-radius:12px;border:1px solid #d4af37}
+.card{background:#1a1a1a;border:1px solid #333;width:320px;border-radius:15px;overflow:hidden;opacity:0;transform:translateY(60px) scale(.9);transition:.8s}
+.card.show{transform:translateY(0) scale(1);opacity:1}
+.card img{width:100%;height:200px;object-fit:cover}
+.card div{padding:20px}
+.card h3{color:#d4af37;margin-bottom:8px}
+.card p{font-size:14px}
+.gallery{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.gallery img{width:160px;height:160px;object-fit:cover;border-radius:12px;border:1px solid #333;opacity:0;transform:scale(.7);transition:.7s}
+.gallery img.show{opacity:1;transform:scale(1)}
+.form-box{background:#1a1a1a;max-width:600px;margin:0 auto;padding:25px;border-radius:12px;border:1px solid #d4af37}
 input,select,textarea{width:100%;padding:12px;margin:8px 0;border-radius:6px;border:1px solid #444;background:#222;color:#fff}
-footer{background:#111;padding:30px;text-align:center;color:#888;font-size:14px}
-@media(max-width:600px){.hero h1{font-size:34px}nav{display:none}}
+footer{background:#111;padding:30px 20px;text-align:center;color:#888;font-size:14px}
+footer a{color:#d4af37;text-decoration:none}
+.whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;z-index:999;animation:pop 1s ease, bounce 2s infinite 1s;box-shadow:0 5px 20px rgba(0,0,0,.5)}
 </style>
 </head>
 <body>
 
+<a href="https://wa.me/923019485263" class="whatsapp-float">💬</a>
+
 <header>
-<div class="logo">AHMAD</div>
-<nav><a href="#anatomy">Anatomy</a><a href="#shop">Shop</a><a href="#dine">Dine</a><a href="#visit">Book a Visit</a></nav>
-<a href="#visit" class="btn">Contact Us</a>
+<div class="logo">AHMAD<span>FASHION DESIGNER</span></div>
+<a href="https://wa.me/923019485263" class="call-btn">WhatsApp</a>
 </header>
 
 <div class="hero">
-<h1>The Anatomy of<br><span>AHMAD Plaza</span></h1>
-<p>Scroll Down To Build The Mall.<br>Just Like In The Video - Piece By Piece.</p>
+<div class="top-number">📞 Call / WhatsApp: 0301-9485263</div>
+<h1>The Anatomy of<br><span>A Perfect Suit</span></h1>
+<p>AHMAD — Fashion Designer. Premium Bespoke Suits, Sherwani & Luxury Tailoring in Faisalabad.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
 <a href="#anatomy" class="btn">Start Building ↓</a>
-<div class="scroll-hint">▼ SCROLL TO EXPLORE ▼</div>
+<a href="https://wa.me/923019485263" class="call-btn">💬 WhatsApp Now</a>
+</div>
+<div class="scroll-hint">▼ SCROLL TO EXPLORE - SUIT BANEGA ▼</div>
 </div>
 
-<!-- VIDEO JAISA ANIMATION -->
 <div class="anatomy" id="anatomy">
-<h2>Discover The Craft — Scroll To Explore</h2>
-<p>01 / 05 — The Building Is Assembling</p>
-<div class="building">
-<div class="floor f5" id="floor5"><b>LEVEL 5 — SKY LOUNGE</b><span>Rooftop • Cinema • Events</span></div>
-<div class="floor f4" id="floor4"><b>LEVEL 4 — OFFICES</b><span>Business Hub • Premium Offices</span></div>
-<div class="floor f3" id="floor3"><b>LEVEL 3 — FOOD COURT</b><span>30+ Restaurants • Cafes</span></div>
-<div class="floor f2" id="floor2"><b>LEVEL 2 — FASHION</b><span>Brands • Jewellery • Boutiques</span></div>
-<div class="floor f1" id="floor1"><b>GROUND — AHMAD MALL</b><span>Main Entrance • Luxury Plaza</span></div>
+<h2>Discover The Craft — Video Jaisa</h2>
+<p>Neeche Scroll Karo — Tukre Ur Kar Aayenge Aur Jur Jayenge</p>
+<img class="main-pic" src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=900" alt="AHMAD Suit">
+<div class="suit">
+<div class="piece p5" id="piece5"><b>05 — FINAL TOUCH ✨</b><span>Pocket Square • Hand Stitching</span></div>
+<div class="piece p4" id="piece4"><b>04 — HORN BUTTONS</b><span>Premium Buttons • Finishing</span></div>
+<div class="piece p3" id="piece3"><b>03 — STRUCTURED LAPEL</b><span>Sharp Lapel • Perfect Shape</span></div>
+<div class="piece p2" id="piece2"><b>02 — SILK LINING</b><span>Soft Silk • Comfort Inside</span></div>
+<div class="piece p1" id="piece1"><b>01 — WOOL FABRIC 🧵</b><span>Premium Wool • AHMAD Collection</span></div>
 </div>
 <div class="progress"><div class="progress-bar" id="bar"></div></div>
-<p id="status" style="color:#d4af37">Keep Scrolling... 0% Built</p>
+<p id="status" style="color:#d4af37;font-weight:bold">Keep Scrolling... 0% Built</p>
+<button class="btn" onclick="replay()">🔁 Animation Dobara Dekho</button>
 </div>
 
-<div class="section" id="shop">
-<h2>Shop</h2>
-<p>Curated luxury brands & flagship boutiques.</p>
-<div class="cards">
-<div class="card"><h3>🛍️ Fashion</h3><p>International fashion, shoes and accessories.</p></div>
-<div class="card"><h3>💎 Jewellery</h3><p>Gold, diamond and luxury watches.</p></div>
-<div class="card"><h3>📱 Electronics</h3><p>Mobiles, laptops and smart tech.</p></div>
+<div class="section">
+<h2>Our Collection</h2>
+<p>Real pics — Client ko sab kuch dikhega.</p>
+<div class="gallery">
+<img class="g-img" src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600">
+<img class="g-img" src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600">
+<img class="g-img" src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600">
+<img class="g-img" src="https://images.unsplash.com/photo-1550246140-29f40b909e5a?w=600">
 </div>
 </div>
 
-<div class="section" id="dine">
-<h2>Dine & Entertainment</h2>
-<p>Fine dining, cafes, cinema and events for all ages.</p>
+<div class="section" id="services">
+<h2>Shop / Services</h2>
+<p>Curated luxury tailoring & fashion.</p>
 <div class="cards">
-<div class="card"><h3>🍽️ Fine Dining</h3><p>Rooftop restaurants & family dining.</p></div>
-<div class="card"><h3>☕ Cafes</h3><p>Premium coffee & desserts.</p></div>
-<div class="card"><h3>🎬 Cinema</h3><p>5-Star cinema & kids zone.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800"><div><h3>👔 Bespoke Suit</h3><p>Custom made suit, starting at $100.</p><br><a href="https://wa.me/923019485263" class="call-btn">Order on WhatsApp</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=800"><div><h3>🤵 Sherwani</h3><p>Premium sherwani, starting at $150.</p><br><a href="https://wa.me/923019485263" class="call-btn">Order on WhatsApp</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1550246140-29f40b909e5a?w=800"><div><h3>✂️ Alteration</h3><p>Perfect fitting & repair.</p><br><a href="https://wa.me/923019485263" class="call-btn">Book on WhatsApp</a></div></div>
 </div>
 </div>
 
 <div class="section" id="visit">
-<h2>Book a Visit</h2>
-<p>Schedule a private tour of AHMAD Plaza.</p>
+<h2>Book Your Fitting</h2>
+<p>Call / WhatsApp: <b style="color:#d4af37">0301-9485263</b></p>
 <div class="form-box">
-<form onsubmit="alert('Thank you! Our team will contact you soon.');return false;">
+<form onsubmit="alert('Thank you! AHMAD will contact you soon on 0301-9485263.');return false;">
 <input placeholder="Your Full Name" required>
 <input placeholder="Your WhatsApp Number" required>
-<select><option>I want to - Shop</option><option>I want to - Open a Shop</option><option>I want to - Book Office</option><option>I want to - Visit Only</option></select>
-<textarea placeholder="Your Message" rows="3"></textarea>
-<button class="btn" style="width:100%">Book Now</button>
+<select><option>I want - Bespoke Suit</option><option>I want - Sherwani</option><option>I want - Alteration</option><option>I want - Visit Only</option></select>
+<textarea placeholder="Your Message - Size, Colour, Date" rows="3"></textarea>
+<button class="btn" style="width:100%">Book Appointment</button>
 </form>
+<a href="https://wa.me/923019485263" class="call-btn" style="width:100%;margin-top:10px;text-align:center">💬 Direct WhatsApp - 0301-9485263</a>
 </div>
 </div>
 
-<footer><b style="color:#d4af37">AHMAD</b> - Premium Shopping Mall & Plaza<br>Main Boulevard, Faisalabad | Open Daily: 10 AM - 11 PM<br>© 2026 AHMAD Commercial Real Estate</footer>
+<footer>
+<b style="color:#d4af37">AHMAD - FASHION DESIGNER</b><br>
+Main Boulevard, Faisalabad | Open Daily: 10 AM - 10 PM<br>
+<b style="color:#fff;font-size:16px">📞 0301-9485263</b><br>
+<p style="margin-top:12px"><a href="https://wa.me/923019485263">💬 WhatsApp</a> | <a href="tel:03019485263">📞 Call Now</a></p>
+© 2026 AHMAD Fashion Designer
+</footer>
 
 <script>
-// VIDEO JAISA SCROLL ANIMATION
-window.addEventListener('scroll', function(){
+function check(){
   let y = window.scrollY;
   let h = document.body.scrollHeight - window.innerHeight;
   let p = Math.min(100, (y / h) * 100);
   document.getElementById('bar').style.width = p + '%';
-  
-  // Har thoda scroll pe ek floor aayega
-  if(y > 300) document.getElementById('floor1').classList.add('show');
-  if(y > 550) document.getElementById('floor2').classList.add('show');
-  if(y > 800) document.getElementById('floor3').classList.add('show');
-  if(y > 1050) document.getElementById('floor4').classList.add('show');
-  if(y > 1300) document.getElementById('floor5').classList.add('show');
-
+  // Ab jaldi jaldi aayega - sirf thoda scroll karna hai
+  if(y > 150) document.getElementById('piece1').classList.add('show');
+  if(y > 300) document.getElementById('piece2').classList.add('show');
+  if(y > 450) document.getElementById('piece3').classList.add('show');
+  if(y > 600) document.getElementById('piece4').classList.add('show');
+  if(y > 750) document.getElementById('piece5').classList.add('show');
   let built = 0;
-  if(y>300) built=20; if(y>550) built=40; if(y>800) built=60; if(y>1050) built=80; if(y>1300) built=100;
-  document.getElementById('status').innerText = built==100 ? '✅ AHMAD Plaza Is Fully Built!' : 'Keep Scrolling... '+built+'% Built';
-
-  // Cards bhi neeche se upar aayenge
-  document.querySelectorAll('.card').forEach(c=>{
+  if(y>150) built=20; if(y>300) built=40; if(y>450) built=60; if(y>600) built=80; if(y>750) built=100;
+  document.getElementById('status').innerText = built==100 ? '✅ Your Suit Is Ready - By AHMAD!' : 'Keep Scrolling... '+built+'% Built';
+  document.querySelectorAll('.card, .g-img').forEach(c=>{
     let top = c.getBoundingClientRect().top;
-    if(top < window.innerHeight-50) c.classList.add('show');
+    if(top < window.innerHeight-30) c.classList.add('show');
   });
-});
+}
+function replay(){
+  document.querySelectorAll('.piece').forEach(p=>p.classList.remove('show'));
+  window.scrollTo({top: document.getElementById('anatomy').offsetTop - 50, behavior:'smooth'});
+  setTimeout(()=>{ document.getElementById('piece1').classList.add('show');
+    setTimeout(()=>document.getElementById('piece2').classList.add('show'),400);
+    setTimeout(()=>document.getElementById('piece3').classList.add('show'),800);
+    setTimeout(()=>document.getElementById('piece4').classList.add('show'),1200);
+    setTimeout(()=>document.getElementById('piece5').classList.add('show'),1600);
+  },800);
+}
+window.addEventListener('scroll', check);
+// Page khulte hi 2 second baad khud animation chale
+setTimeout(()=>{ document.getElementById('piece1').classList.add('show'); }, 1000);
+check();
 </script>
 </body>
 </html>
